@@ -1,3 +1,4 @@
+using ACME.LearningCenterPlatform.API.Dashboard.Infrastructure.Interfaces.ASP.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.IAM.Infrastructure.Interfaces.ASP.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.Profiles.Infrastructure.Interfaces.ASP.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.Publishing.Infrastructure.Interfaces.ASP.Configuration.Extensions;
@@ -22,6 +23,7 @@ builder.AddSharedContextServices();
 builder.AddPublishingContextServices();
 builder.AddProfilesContextServices();
 builder.AddIamContextServices();
+builder.AddDashboardContextServices();
 
 // Mediator Configuration
 builder.AddCortexMediatorServices();

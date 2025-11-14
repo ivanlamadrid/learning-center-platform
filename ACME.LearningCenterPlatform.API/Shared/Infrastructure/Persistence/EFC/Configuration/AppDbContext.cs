@@ -2,6 +2,7 @@
 // using ACME.LearningCenterPlatform.API.IAM.Infrastructure.Persistence.EFC.Configuration.Extensions;
 // using ACME.LearningCenterPlatform.API.Profiles.Infrastructure.Persistence.EFC.Configuration.Extensions;
 
+using ACME.LearningCenterPlatform.API.Dashboard.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.IAM.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.Profiles.Infrastructure.Persistence.EFC.Configuration.Extensions;
 using ACME.LearningCenterPlatform.API.Publishing.Infrastructure.Persistence.EFC.Configuration.Extensions;
@@ -56,6 +57,9 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
 
         // IAM Context
         builder.ApplyIamConfiguration();
+
+        // Dashboard Context
+        builder.ConfigureDashboardContext();
 
         // General Naming Convention for the database objects
         builder.UseSnakeCaseNamingConvention();
